@@ -194,6 +194,9 @@ def export():
     response.headers["Content-Type"] = "text/csv; charset=utf-8"
     return response
 
+
+ # Initialize database tables
+init_db()
+
 if __name__ == "__main__":
-    init_db()
     app.run(debug=True)
